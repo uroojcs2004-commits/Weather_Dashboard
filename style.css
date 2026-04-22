@@ -1,0 +1,77 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(13deg, #74ebd5, #ACB6E5);
+}
+
+.container {
+    background-color: white;
+    padding: 30px 25px;
+    border-radius: 15px;
+    width: 350px;
+    text-align: center;
+    box-sizing: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+input {
+    width: 70%;
+    padding: 10px;
+    border: 2px solid whitesmoke;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #4facfe;
+}
+
+button {
+    padding: 10px 15px;
+    margin-left: 5px;
+    border: none;
+    border-radius: 8px;
+    background-color: #4facfe;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00c6ff;
+    transform: scale(1.05);
+}
+
+#result {
+    margin: 5px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #f5f9ff;
+}
+
+#result p {
+    margin: 5px;
+    color: #555;
+    font-size: 16px;
+}
+
+#cityName {
+    font-size: 20px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+#error {
+    margin-top: 10px;
+    color: red;
+    font-size: 14px;
+}
